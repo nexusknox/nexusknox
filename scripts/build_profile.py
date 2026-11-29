@@ -21,6 +21,8 @@ README = ROOT / "README.md"
 SUBTITLES = {
     "llm-response-evaluator": "LLM-as-judge",
     "labellint": "label auditing",
+    "swe-taskforge": "challenge grading",
+    "rubricguard": "rubric auditing",
 }
 
 # Tech names to look for in a repo's description/topics, in display order.
@@ -34,8 +36,10 @@ AI_WORDS = re.compile(r"\b(ai|llm|llms|gemini|openai|gpt)\b", re.I)
 AI_TOPICS = {"ai", "llm", "gemini", "gemini-api", "openai", "llm-evaluation", "machine-learning", "rag"}
 DESKTOP_WORDS = re.compile(r"\bdesktop[ -]app\b", re.I)
 DESKTOP_TOPICS = {"desktop-app", "tkinter"}
+# Topics only: almost every repo description mentions tests, so words would misfile apps.
+RELIABILITY_TOPICS = {"reliability", "integration-testing", "failure-injection", "code-evaluation"}
 
-GOLD, VIOLET, GREEN, AQUA = "#F5B700", "#a78bfa", "#34d058", "#2dd4bf"
+GOLD, VIOLET, GREEN, AQUA, CORAL = "#F5B700", "#a78bfa", "#34d058", "#2dd4bf", "#fb7185"
 FONT = "'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif"
 R, W = 72, 800
 AI_PER_ROW, APP_PER_ROW, DESKTOP_PER_ROW = 4, 3, 4
@@ -62,6 +66,10 @@ def is_desktop(repo):
 def is_ai(repo):
     text = f'{repo["name"]} {repo.get("description") or ""}'
     return bool(AI_TOPICS & set(repo.get("topics", []))) or bool(AI_WORDS.search(text))
+
+
+def is_reliability(repo):
+    return bool(RELIABILITY_TOPICS & set(repo.get("topics", [])))
 
 
 def subtitle(repo):
@@ -98,7 +106,9 @@ def rows(items, per_row, gap, y0):
 
 
 def bubble(index, repo, x, y, kind):
-    ring, halo = {"ai": ("rG", "hG"), "app": ("rV", "hV"), "desktop": ("rA", "hA")}[kind]
+    ring, halo = {
+        "ai": ("rG", "hG"), "app": ("rV", "hV"), "desktop": ("rA", "hA"), "reliability": ("rR", "hR"),
+    }[kind]
     lines = name_lines(repo["name"])
     sub = subtitle(repo)
     total = len(lines) * 17 + (21 if sub else 0)
@@ -133,13 +143,15 @@ def section(y, color, label):
 def build_svg(repos):
     desktop = [r for r in repos if is_desktop(r)]
     ai = [r for r in repos if is_ai(r) and not is_desktop(r)]
-    apps = [r for r in repos if not is_ai(r) and not is_desktop(r)]
+    reliability = [r for r in repos if is_reliability(r) and not is_ai(r) and not is_desktop(r)]
+    apps = [r for r in repos if not is_ai(r) and not is_desktop(r) and not is_reliability(r)]
     live_total = sum(1 for r in repos if r.get("homepage"))
     css, shapes, labels = [], [], []
     y = 135
     index = 0
     for group, per_row, gap, color, title, kind in (
         (ai, AI_PER_ROW, AI_GAP, GOLD, "AI & evaluation", "ai"),
+        (reliability, AI_PER_ROW, AI_GAP, CORAL, "Reliability & testing", "reliability"),
         (apps, APP_PER_ROW, APP_GAP, VIOLET, None, "app"),
         (desktop, DESKTOP_PER_ROW, AI_GAP, AQUA, "Desktop tools · Windows .exe downloads", "desktop"),
     ):
@@ -165,6 +177,8 @@ def build_svg(repos):
 <radialGradient id="hG"><stop offset=".7" stop-color="{GOLD}" stop-opacity=".16"/><stop offset="1" stop-color="{GOLD}" stop-opacity="0"/></radialGradient>
 <radialGradient id="hV"><stop offset=".7" stop-color="{VIOLET}" stop-opacity=".18"/><stop offset="1" stop-color="{VIOLET}" stop-opacity="0"/></radialGradient>
 <linearGradient id="rA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#99f6e4"/><stop offset="1" stop-color="#0d9488"/></linearGradient>
+<linearGradient id="rR" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fecdd3"/><stop offset="1" stop-color="#e11d48"/></linearGradient>
+<radialGradient id="hR"><stop offset=".7" stop-color="{CORAL}" stop-opacity=".16"/><stop offset="1" stop-color="{CORAL}" stop-opacity="0"/></radialGradient>
 <radialGradient id="hA"><stop offset=".7" stop-color="{AQUA}" stop-opacity=".16"/><stop offset="1" stop-color="{AQUA}" stop-opacity="0"/></radialGradient>
 </defs>
 <style>
