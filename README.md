@@ -1,25 +1,43 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:F5B700&height=200&section=header&text=Nexus%20Knox&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=I%20build%20AI%20tools%20%E2%80%94%20and%20then%20I%20test%20whether%20you%20should%20trust%20them&descSize=16&descAlignY=58" />
+<a id="readme-top"></a>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=800&color=F5B700&center=true&vCenter=true&width=720&multiline=false&lines=%3E+evaluating+LLM+outputs...;%3E+auditing+training+labels...;%3E+shipping+full-stack+apps...;%3E+building+Windows+tools+that+never+lose+a+file...;%3E+status%3A+building+in+public+%E2%9A%A1" alt="Typing animation" />
-</p>
+<img width="100%" src="assets/pipeline/hero.svg" alt="Nexus Knox. Nothing I build ships until it has earned it. A pipeline animation runs through six stages: whoami, build, test, evaluate, ship and next." />
 
-<div align="center">
-
-<!-- BADGE:START --><a href="https://github.com/nexusknox?tab=repositories"><img src="https://img.shields.io/badge/projects-21_public-302b63?style=flat-square&labelColor=0f0c29" /></a><!-- BADGE:END -->
-<img src="https://img.shields.io/badge/tests-run_on_every_push-2ea043?style=flat-square&labelColor=0f0c29" />
-
-</div>
+<p align="center"><a href="#whoami"><code>01 whoami</code></a> → <a href="#build"><code>02 build</code></a> → <a href="#test"><code>03 test</code></a> → <a href="#evaluate"><code>04 evaluate</code></a> → <a href="#ship"><code>05 ship</code></a> → <a href="#next"><code>06 next</code></a></p>
 
 <!-- AVAILABILITY: edit the line below, then delete this comment's opening and closing markers to show it.
 <p align="center"><b>📍 Based in YOUR CITY, Kenya</b> · 🟢 Open to freelance work and junior roles</p>
 -->
 
-<img width="100%" src="assets/divider.svg" />
+<a id="whoami"></a>
+<img width="100%" src="assets/pipeline/stage-1.svg" alt="Stage 1 of 6: whoami" />
 
-## 🧪 Evaluation report
+<img width="100%" src="assets/pipeline/whoami.svg" alt="Terminal running whoami: evaluating LLM outputs, auditing training labels, shipping full-stack apps, building Windows tools that never lose a file, status: building in public." />
 
-<img width="100%" src="assets/eval-scan.svg" alt="animated evaluation report" />
+I'm Nexus Knox, a software engineer who builds full-stack apps and AI tools, and then tests whether they deserve to be trusted. I'm drawn to AI evaluation, software testing, problem solving, and the mathematics and computing underneath them. Most of my work starts with one question: *how would I know if this is wrong?*
+
+<a id="build"></a>
+<img width="100%" src="assets/pipeline/stage-2.svg" alt="Stage 2 of 6: build" />
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,ts,nextjs,react,tailwind,flask,postgres,supabase,docker,linux,git,githubactions,vscode&perline=14" alt="Toolbox: Python, FastAPI, TypeScript, Next.js, React, Tailwind CSS, Flask, PostgreSQL, Supabase, Docker, Linux, Git, GitHub Actions, VS Code" />
+</p>
+
+Python first. FastAPI and Next.js for full-stack work, PostgreSQL for data, and Docker and GitHub Actions so things run the same way twice.
+
+<a id="test"></a>
+<img width="100%" src="assets/pipeline/stage-3.svg" alt="Stage 3 of 6: test" />
+
+Four rules I build by, each with a repository that shows it in practice:
+
+- **Prove the grader before trusting it.** [`swe-taskforge`](https://github.com/nexusknox/swe-taskforge) treats a coding challenge as unproven until its reference solution passes repeatedly and its deliberately broken starter fails for the intended reasons.
+- **Audit the rubric before it grades.** [`rubricguard`](https://github.com/nexusknox/rubricguard) reports where an AI-evaluation rubric would mis-grade: unchecked requirements, contradictions, ambiguous wording.
+- **Reproduce a failure before fixing it.** [`integration-failure-lab`](https://github.com/nexusknox/integration-failure-lab) gives every failure scenario a reproduction test, a root-cause write-up and a verified fix.
+- **Data counts only if it is proven.** [`bugfix-dataset`](https://github.com/nexusknox/bugfix-dataset) counts a bug record as verified only when its new tests fail without the fix and pass with it.
+
+<a id="evaluate"></a>
+<img width="100%" src="assets/pipeline/stage-4.svg" alt="Stage 4 of 6: evaluate" />
+
+<img width="100%" src="assets/eval-scan.svg" alt="Animated evaluation report" />
 
 | Criterion | Verdict | Evidence |
 |:--|:--:|:--|
@@ -32,60 +50,10 @@
 | Proves a grader is right before trusting it | ✅ | `swe-taskforge` checks that the reference passes and the starter fails for the intended reason; `rubricguard` audits rubrics before they grade |
 | Reproduces failures before fixing them | ✅ | Six integration failures in `integration-failure-lab`, each with a reproduction test, root cause and verified fix |
 
-<img width="100%" src="assets/divider.svg" />
+<a id="ship"></a>
+<img width="100%" src="assets/pipeline/stage-5.svg" alt="Stage 5 of 6: ship" />
 
-## 🔬 Engineering portfolio
-
-| Project | What it does | Verification |
-|:--|:--|:--|
-| [**SWE TaskForge**](https://github.com/nexusknox/swe-taskforge) | Authors, verifies and grades software-engineering challenges. Untrusted submissions run only in a locked-down Docker sandbox (no network, read-only, resource limits). | 170 tests (one strict xfail documents a known gap)<br>[![CI](https://github.com/nexusknox/swe-taskforge/actions/workflows/ci.yml/badge.svg)](https://github.com/nexusknox/swe-taskforge/actions/workflows/ci.yml) |
-| [**Integration Failure Lab**](https://github.com/nexusknox/integration-failure-lab) | Five FastAPI services and PostgreSQL that reproduce real integration failures: expired credentials, bad payloads, database outages, webhook retries, missing config, timeouts. | 148 tests against real PostgreSQL, Docker Compose smoke test in CI<br>[![CI](https://github.com/nexusknox/integration-failure-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/nexusknox/integration-failure-lab/actions/workflows/ci.yml) |
-| [**RubricGuard**](https://github.com/nexusknox/rubricguard) | Audits AI evaluation rubrics before they grade anything: unchecked requirements, contradictions, ambiguous wording, points a broken solution can collect. | 245 tests, 99% branch coverage<br>[![CI](https://github.com/nexusknox/rubricguard/actions/workflows/ci.yml/badge.svg)](https://github.com/nexusknox/rubricguard/actions/workflows/ci.yml) |
-
-<img width="100%" src="assets/divider.svg" />
-
-## ⚡ Projects
-
-<a href="https://github.com/nexusknox?tab=repositories">
-  <img width="100%" src="assets/repo-bubbles.svg" alt="My public repos as floating bubbles" />
-</a>
-
-<p align="center">
-  <b>🚀 Try them live:</b>
-  <a href="https://support-ticket-system-sigma-two.vercel.app">Support desk</a> ·
-  <a href="https://job-application-tracker-peach-kappa.vercel.app">Job tracker</a> ·
-  <a href="https://link-shortener-phi-swart.vercel.app">Link shortener</a> ·
-  <a href="https://event-rsvp-seven.vercel.app">Event RSVP</a>
-</p>
-
-<p align="center">
-  <b>🖥️ Download and run (Windows):</b>
-  <a href="https://github.com/nexusknox/file-organizer/releases/latest">File Organizer</a> ·
-  <a href="https://github.com/nexusknox/duplicate-finder/releases/latest">Duplicate Finder</a> ·
-  <a href="https://github.com/nexusknox/bulk-renamer/releases/latest">Bulk Renamer</a> ·
-  <a href="https://github.com/nexusknox/disk-space-analyzer/releases/latest">Disk Space Analyzer</a> ·
-  <a href="https://github.com/nexusknox/image-resizer/releases/latest">Image Resizer</a> ·
-  <a href="https://github.com/nexusknox/folder-backup/releases/latest">Folder Backup</a>
-</p>
-
-<img width="100%" src="assets/divider.svg" />
-
-## 🧰 Toolbox
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,ts,nextjs,react,tailwind,flask,postgres,supabase,docker,linux,git,githubactions,vscode&perline=14" />
-</p>
-
-<img width="100%" src="assets/divider.svg" />
-
-## 🐍 Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=nexusknox&theme=tokyonight&hide_border=true&background=0f0c29&ring=F5B700&fire=F5B700&currStreakLabel=F5B700" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nexusknox&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=F5B700" />
-
-</div>
+Small, tested commits; CI on my recent repositories; a tagged release when something is ready.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nexusknox/nexusknox/output/github-snake-dark.svg" />
@@ -93,16 +61,19 @@
   <img alt="contribution snake" src="https://raw.githubusercontent.com/nexusknox/nexusknox/output/github-snake-dark.svg" />
 </picture>
 
-<img width="100%" src="assets/divider.svg" />
+<a id="next"></a>
+<img width="100%" src="assets/pipeline/stage-6.svg" alt="Stage 6 of 6: next" />
 
-## 📡 Reach me
+**In Progress / Planned.** Not public yet, and described by what they are meant to do:
 
-<div align="center">
+| Project | Status | Intent |
+|:--|:--|:--|
+| PipelineDoctor | Planned | Diagnose why CI/CD pipelines fail, from their logs and configuration. |
+| SecureCode Benchmark | Planned | Measure whether AI-generated code introduces security vulnerabilities. |
 
-<a href="https://wa.me/254111341897"><img src="https://img.shields.io/badge/WhatsApp-0f0c29?style=for-the-badge&logo=whatsapp&logoColor=F5B700"/></a>
-<a href="https://linkedin.com/in/ivan-Kipkoech"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:ivanedens55@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<p align="center">
+  <a href="mailto:ivanedens55@gmail.com"><img src="assets/pipeline/contact-email.svg" alt="Email Nexus Knox at ivanedens55@gmail.com" /></a>
+  <a href="https://linkedin.com/in/ivan-Kipkoech"><img src="assets/pipeline/contact-linkedin.svg" alt="Nexus Knox on LinkedIn" /></a>
+</p>
 
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F5B700,50:302b63,100:0f0c29&height=100&section=footer&animation=twinkling" />
+<a href="#readme-top"><img width="100%" src="assets/pipeline/footer.svg" alt="Pipeline complete, exit 0. Back to the top of the profile." /></a>

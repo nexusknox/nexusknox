@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="110" viewBox="0 0 820 110" role="img" aria-label="Pipeline complete, exit 0. Back to the top of the profile.">
+<title>Pipeline complete, exit 0. Back to the top of the profile.</title>
+<style>.cur{animation:blink 1s steps(1) infinite}@keyframes blink{0%,50%{opacity:1}51%,100%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0b24"/><stop offset="1" stop-color="#1b1647"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd84d"/><stop offset="1" stop-color="#d98e00"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#fff" fill-opacity=".05"/></pattern>
+<clipPath id="card"><rect width="820" height="110" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#card)"><rect width="820" height="110" fill="url(#bg)"/><rect width="820" height="110" fill="url(#dots)"/></g>
+<rect x=".75" y=".75" width="818.5" height="108.5" rx="15.25" fill="none" stroke="#F5B700" stroke-opacity=".22" stroke-width="1.5"/>
+<text x="40" y="48" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="16" fill="#8f89c9">$ ./profile --run</text>
+<text x="40" y="80" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="20" font-weight="700" fill="#2ea043">pipeline complete · exit 0</text>
+<text x="764" y="80" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#F5B700">back to top ↑</text>
+<rect class="cur" x="769" y="67" width="9" height="16" fill="#F5B700"/>
+</svg>

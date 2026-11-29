@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="439" height="64" viewBox="0 0 439 64" role="img" aria-label="Nexus Knox on LinkedIn: linkedin.com/in/ivan-Kipkoech">
+<title>Nexus Knox on LinkedIn: linkedin.com/in/ivan-Kipkoech</title>
+<style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0b24"/><stop offset="1" stop-color="#1b1647"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd84d"/><stop offset="1" stop-color="#d98e00"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#fff" fill-opacity=".05"/></pattern>
+<clipPath id="card"><rect width="439" height="64" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#card)"><rect width="439" height="64" fill="url(#bg)"/><rect width="439" height="64" fill="url(#dots)"/></g>
+<rect x=".75" y=".75" width="437.5" height="62.5" rx="15.25" fill="none" stroke="#F5B700" stroke-opacity=".22" stroke-width="1.5"/>
+<rect x="12" y="12" width="98" height="40" rx="9" fill="#F5B700"/>
+<text x="61" y="38" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" font-weight="800" letter-spacing="1" fill="#0f0c29">LINKEDIN</text>
+<text x="128" y="39" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="16" fill="#ece9ff">linkedin.com/in/ivan-Kipkoech</text>
+</svg>
