@@ -7,7 +7,6 @@
 <div align="center">
 
 <!-- BADGE:START --><a href="https://github.com/nexusknox?tab=repositories"><img src="https://img.shields.io/badge/projects-21_public-302b63?style=flat-square&labelColor=0f0c29" /></a><!-- BADGE:END -->
-<img src="https://img.shields.io/badge/shipping-weekly-F5B700?style=flat-square&labelColor=0f0c29" />
 <img src="https://img.shields.io/badge/tests-run_on_every_push-2ea043?style=flat-square&labelColor=0f0c29" />
 
 </div>
@@ -30,7 +29,18 @@
 | Knows when an AI judge is biased | ✅ | Position-bias check in `llm-response-evaluator` |
 | Measures data quality, not vibes | ✅ | Cohen's kappa in `labellint` |
 | Handles real files without losing any | ✅ | <!-- DESKTOP:START -->6<!-- DESKTOP:END --> Windows tools with preview before every change, one-click undo, Recycle Bin instead of delete, and all-or-nothing renames in `bulk-renamer` |
-| Currently leveling up | 🔄 | Contributing REST API tests to [CVAT](https://github.com/cvat-ai/cvat) · Docker · pytest at scale |
+| Proves a grader is right before trusting it | ✅ | `swe-taskforge` checks that the reference passes and the starter fails for the intended reason; `rubricguard` audits rubrics before they grade |
+| Reproduces failures before fixing them | ✅ | Six integration failures in `integration-failure-lab`, each with a reproduction test, root cause and verified fix |
+
+<img width="100%" src="assets/divider.svg" />
+
+## 🔬 Engineering portfolio
+
+| Project | What it does | Verification |
+|:--|:--|:--|
+| [**SWE TaskForge**](https://github.com/nexusknox/swe-taskforge) | Authors, verifies and grades software-engineering challenges. Untrusted submissions run only in a locked-down Docker sandbox (no network, read-only, resource limits). | 170 tests (one strict xfail documents a known gap)<br>[![CI](https://github.com/nexusknox/swe-taskforge/actions/workflows/ci.yml/badge.svg)](https://github.com/nexusknox/swe-taskforge/actions/workflows/ci.yml) |
+| [**Integration Failure Lab**](https://github.com/nexusknox/integration-failure-lab) | Five FastAPI services and PostgreSQL that reproduce real integration failures: expired credentials, bad payloads, database outages, webhook retries, missing config, timeouts. | 148 tests against real PostgreSQL, Docker Compose smoke test in CI<br>[![CI](https://github.com/nexusknox/integration-failure-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/nexusknox/integration-failure-lab/actions/workflows/ci.yml) |
+| [**RubricGuard**](https://github.com/nexusknox/rubricguard) | Audits AI evaluation rubrics before they grade anything: unchecked requirements, contradictions, ambiguous wording, points a broken solution can collect. | 245 tests, 99% branch coverage<br>[![CI](https://github.com/nexusknox/rubricguard/actions/workflows/ci.yml/badge.svg)](https://github.com/nexusknox/rubricguard/actions/workflows/ci.yml) |
 
 <img width="100%" src="assets/divider.svg" />
 
