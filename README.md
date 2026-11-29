@@ -64,12 +64,12 @@ Small, tested commits; CI on my recent repositories; a tagged release when somet
 <a id="next"></a>
 <img width="100%" src="assets/pipeline/stage-6.svg" alt="Stage 6 of 6: next" />
 
-**In Progress / Planned.** Not public yet, and described by what they are meant to do:
+**Recently released.** Both were listed here as planned, and are now public:
 
-| Project | Status | Intent |
+| Project | Status | What it does |
 |:--|:--|:--|
-| PipelineDoctor | Planned | Diagnose why CI/CD pipelines fail, from their logs and configuration. |
-| SecureCode Benchmark | Planned | Measure whether AI-generated code introduces security vulnerabilities. |
+| [PipelineDoctor](https://github.com/nexusknox/pipelinedoctor) | v0.1.0 | Explains why a GitHub Actions run failed, from its log, and checks the diagnosis against the repository at the commit the run used. |
+| [SecureCode Benchmark](https://github.com/nexusknox/securecode-benchmark) | v0.1.0 | Measures security scanners on vulnerable and fixed Python code whose answer key is proven by working exploits; publishes Bandit's measured results. |
 
 <p align="center">
   <a href="mailto:ivanedens55@gmail.com"><img src="assets/pipeline/contact-email.svg" alt="Email Nexus Knox at ivanedens55@gmail.com" /></a>
