@@ -42,11 +42,11 @@ Four rules I build by, each with a repository that shows it in practice:
 | Criterion | Verdict | Evidence |
 |:--|:--:|:--|
 | Builds things that actually run | ✅ | <!-- COUNT:START -->21<!-- COUNT:END --> public projects, <!-- LIVE:START -->6<!-- LIVE:END --> deployed live |
-| Doesn't trust model output blindly | ✅ | Schema validation and prompt-injection guards in every AI app |
-| Tests before shipping | ✅ | 55–65 pytest tests each on three full-stack APIs, plus GitHub Actions CI; every desktop tool tested on temporary folders |
+| Doesn't trust model output blindly | ✅ | Schema validation of model output in every AI app; prompt-injection guards wherever untrusted text reaches the model |
+| Tests before shipping | ✅ | 55–65 pytest tests each on four full-stack APIs, run against real PostgreSQL, plus GitHub Actions CI; every desktop tool tested on temporary folders |
 | Knows when an AI judge is biased | ✅ | Position-bias check in `llm-response-evaluator` |
 | Measures data quality, not vibes | ✅ | Cohen's kappa in `labellint` |
-| Handles real files without losing any | ✅ | <!-- DESKTOP:START -->6<!-- DESKTOP:END --> Windows tools with preview before every change, one-click undo, Recycle Bin instead of delete, and all-or-nothing renames in `bulk-renamer` |
+| Handles real files without losing any | ✅ | <!-- DESKTOP:START -->6<!-- DESKTOP:END --> Windows tools that never permanently delete a file: preview and one-click undo where files are renamed or moved, Recycle Bin instead of delete, and all-or-nothing renames in `bulk-renamer` |
 | Proves a grader is right before trusting it | ✅ | `swe-taskforge` checks that the reference passes and the starter fails for the intended reason; `rubricguard` audits rubrics before they grade |
 | Reproduces failures before fixing them | ✅ | Six integration failures in `integration-failure-lab`, each with a reproduction test, root cause and verified fix |
 
