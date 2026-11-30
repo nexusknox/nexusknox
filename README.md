@@ -41,7 +41,7 @@ Four rules I build by, each with a repository that shows it in practice:
 
 | Criterion | Verdict | Evidence |
 |:--|:--:|:--|
-| Builds things that actually run | ✅ | <!-- COUNT:START -->21<!-- COUNT:END --> public projects, <!-- LIVE:START -->5<!-- LIVE:END --> deployed live |
+| Builds things that actually run | ✅ | <!-- COUNT:START -->23<!-- COUNT:END --> public projects, <!-- LIVE:START -->5<!-- LIVE:END --> deployed live |
 | Doesn't trust model output blindly | ✅ | Schema validation of model output in every AI app; prompt-injection guards wherever untrusted text reaches the model |
 | Tests before shipping | ✅ | 55–65 pytest tests each on four full-stack APIs, run against real PostgreSQL, plus GitHub Actions CI; every desktop tool tested on temporary folders |
 | Knows when an AI judge is biased | ✅ | Position-bias check in `llm-response-evaluator` |
